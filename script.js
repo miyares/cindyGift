@@ -430,7 +430,79 @@ const GOAT_VIDEOS = [
   { id: '3V0eTsiApxU', title: 'Dancing Goats' },
   { id: 'l9IKzbbcCs0', title: 'Funny Goats Dancing' },
   // First steps
-  { id: '0IE6ovgqaYo', title: 'Brand New Baby Mini Goat Takes Her First Steps!' }
+  { id: '0IE6ovgqaYo', title: 'Brand New Baby Mini Goat Takes Her First Steps!' },
+  // --- Batch 4: appended to extend future days (does not change past picks) ---
+  // Christmas trees, round two
+  { id: 'V-wcJ7kelRU', title: "Goats at Hanson farm ready to 'demolish' recycled Christmas trees" },
+  { id: 'VvoYFaPZeLc', title: "'They love it': Goats eat old Christmas trees" },
+  { id: 'efY16qe0CBU', title: 'Goats Snack on Old Christmas Trees' },
+  { id: 'cMWG2KnGdlI', title: 'OML: Goats Eat Christmas Trees' },
+  // Snow days
+  { id: 'GZ_W_P932NA', title: 'The Belmont Goats playing in the snow' },
+  { id: 'csuKF2B781s', title: 'Dolly and Dotti - Baby Goats playing in the Snow!' },
+  { id: 'yqWm6crwudU', title: "Mountain Goats in Canada's Rockies still Carrying their Amazing Winter Coats" },
+  { id: 'UkIO8x2xuws', title: "It's so cold in Atlanta, the goats are wearing coats" },
+  // Sledding goats
+  { id: 'NsQsPr6NDqY', title: 'Team Snazzy Goat: Sledding!' },
+  { id: 'Q0kLp5DTGYY', title: 'Team Snazzy Goat: First time goat-sledding!' },
+  { id: 'YQdVHy6eJKM', title: 'Sledding with Goats' },
+  { id: 'u4gIGhBX9Ok', title: 'Goat Snow Day! Sledding with Goats!' },
+  { id: '7kUA-0AHUWA', title: 'Sleds Pulled by Happy Goats' },
+  { id: 'jw-ECZowQ7k', title: 'Watch Our GOAT PULLING a SLED for the First Time!' },
+  { id: '24Dqq2MwUAQ', title: 'Sledding goats! Brucie loves his toboggan! #goats #animals #funny #cute #sledding #viral #pets #fun' },
+  // Sweaters & pajamas
+  { id: 'yyL7L4J-M4s', title: 'Triplet Newborn Goats in Sweaters!' },
+  { id: '1gcZ84VIRmo', title: 'Baby goats in clothes playing on a trampoline' },
+  { id: 'AK9fEtH_N3k', title: 'Baby Goats In Pajamas' },
+  { id: '0TREV-_5INY', title: 'Goats in Pajamas!!' },
+  // Hay bales & logs
+  { id: 'nHkrKTj9b68', title: 'Goat Kids Climbing on the Hay Bale and Playing in the Barn MVI_8134.AVI' },
+  { id: 'cvzF4TPk8z0', title: 'The Z-Team: Kids Playing on Lil Z' },
+  { id: 'QWtVRGSU994', title: 'Baby goats playing on log' },
+  { id: 'H6eeNXH48F8', title: 'Goats Playing King of the Log' },
+  // Animal friends
+  { id: 'OArbOdaxO_A', title: 'Dog and Baby goat are best friends!' },
+  { id: '_0S1PHTt4OY', title: 'Goat And Senior Dog Are The Best Adventure Buddies | The Dodo Odd Couples' },
+  { id: '3Th4okFICCw', title: 'Baby Goat Tries to Headbutt Cat' },
+  { id: 'PibqwG1R8WI', title: 'Baby Goat Raised By A Cat Now Thinks She’s One Too | The Dodo' },
+  { id: 'bv2OGph5Kec', title: 'Mr. G and Jellybean' },
+  { id: 'ZMHlv-Qa2fI', title: 'Bullied donkey learns to open gate so he can be with goat friend' },
+  { id: 'npFfZ14rusI', title: "Goat jumps on donkey's back to reach leaves" },
+  { id: 'wCRJzxRfC0o', title: 'Goat casually hitches ride on back of donkey' },
+  { id: 'MuQqEwwhzPE', title: 'Goat Takes Ride On Horses Back' },
+  { id: 'ZuZgeYqltGU', title: 'Cow And Goat Are Best Of Friends' },
+  { id: 'OeGSVujwV38', title: 'Goats climbs on cow' },
+  { id: 'z8iCGVO2y-g', title: 'Chicken Sits On Goat Friend || ViralHog' },
+  { id: '7s-YNX7w0eI', title: 'Unlikely bond: goat and rooster are the best of friends' },
+  { id: 'jyBTHZMuiOU', title: 'Baby Goats Jumping On Mama Llama' },
+  // Goats out and about
+  { id: 'AgiCzpAuYx4', title: 'Cute Goat Gets a Piggy Back Ride' },
+  { id: 'TpG6OgHO-wc', title: 'Video You Have To See: A Goat Riding a Guy Riding a Bike' },
+  // Valentine's kisses
+  { id: 'rxDyGMIIZPs', title: "Happy Valentine's Day❤️ Tidbit was showered with love from Miles and Cooper ❤️#animalkisses #goats" },
+  { id: 'vyI5Y2M6VWw', title: "Dog and Goat Go on Valentine's Day Dinner Date" },
+  { id: 'O2LuODjUcKw', title: 'UMPY GOAT giving kisses in exchange for a treat. ' },
+  { id: '7Ko4tA03dO4', title: 'Affectionate Goats Lick Woman to Show Love - 1188715' },
+  // Walks & joyrides
+  { id: 'NkIM0U9AfOQ', title: "Stubborn Goat Refuses to Get Off Man's Jeep" },
+  { id: '59C-wj0o0K4', title: 'WALKING GOATS ON LEASHES!' },
+  // Playgrounds, slides & trampolines
+  { id: 'oYSS7MlQ7o0', title: 'Happy Goats on a Trampoline || ViralHog' },
+  { id: 'BG6ggoa8i_w', title: '2 week old goats vs slide' },
+  { id: 'SOqnk7FiaY8', title: 'Goats Playing on Slide' },
+  { id: '5wvsBpC12eA', title: 'Baby Goats visit playground' },
+  { id: 'nYAUvW4hgUw', title: 'Goat playground' },
+  { id: 'gCbq_oppNcQ', title: 'Nigerian Dwarf kids playing on their goat playground' },
+  // Spring kids & zoomies
+  { id: 'KqhJnd0aIeU', title: 'Jumping Nigerian dwarf goats are super fun and adorable!' },
+  { id: 'wvNSstp-7k8', title: 'Nigerian Dwarf Goat Kids Playing' },
+  { id: 'jSBmnbN9Qvw', title: 'baby goat zoomies' },
+  { id: '8U2onyvjEhc', title: 'Frank has the Zoomies' },
+  { id: 'D9aXZnXZ19Q', title: 'Baby Pygmy Goats playing #goat  #cute #babygoats #animals' },
+  { id: 'E18M81mHCOQ', title: 'Oberhasli Goat Kids Playing' },
+  { id: '374wdROpuZc', title: 'Baby Nubian Goats Playing Goat kids' },
+  { id: 'M8hqjo2NN4o', title: 'Alpine Triplet Kid Goat Sweetness!' },
+  { id: 'kh7rYn180hI', title: 'Baby Mountain Goat Learns to Climb' }
   // Add more verified videos here by finding them on YouTube and copying the video ID
   // Example: { id: 'VIDEO_ID_HERE', title: 'Description' },
 ];
